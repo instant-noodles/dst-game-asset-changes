@@ -1,24 +1,37 @@
 {
-  "_totalAll": 6,
-  "_totalChanged": 6,
-  "_totalNew": 0,
+  "_totalAll": 12,
+  "_totalChanged": 10,
+  "_totalNew": 2,
   "_totalRemoved": 0,
   "all": {
-    "databundles/anim_dynamic.zip/anim/dynamic/wanda_western.zip": "Changed",
-    "databundles/anim_dynamic.zip/anim/dynamic/wanda_western_old.zip": "Changed",
-    "databundles/anim_dynamic.zip/anim/dynamic/wanda_western_young.zip": "Changed",
-    "dynamic/wanda_western.dyn": "Changed",
-    "dynamic/wanda_western_old.dyn": "Changed",
-    "dynamic/wanda_western_young.dyn": "Changed"
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_cawnival.zip": "Changed",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_fantasy.zip": "Changed",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_hallowed.zip": "Changed",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_handmade.zip": "Changed",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_rose.zip": "Changed",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_western.zip": "Changed",
+    "databundles/anim_dynamic.zip/anim/dynamic/firepit_baker.zip": "New",
+    "dynamic/decor_phonograph_cawnival.dyn": "Changed",
+    "dynamic/decor_phonograph_fantasy.dyn": "Changed",
+    "dynamic/decor_phonograph_handmade.dyn": "Changed",
+    "dynamic/decor_phonograph_rose.dyn": "Changed",
+    "dynamic/firepit_baker.dyn": "New"
   },
   "changed": [
-    "databundles/anim_dynamic.zip/anim/dynamic/wanda_western.zip",
-    "databundles/anim_dynamic.zip/anim/dynamic/wanda_western_old.zip",
-    "databundles/anim_dynamic.zip/anim/dynamic/wanda_western_young.zip",
-    "dynamic/wanda_western.dyn",
-    "dynamic/wanda_western_old.dyn",
-    "dynamic/wanda_western_young.dyn"
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_cawnival.zip",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_fantasy.zip",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_hallowed.zip",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_handmade.zip",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_rose.zip",
+    "databundles/anim_dynamic.zip/anim/dynamic/decor_phonograph_western.zip",
+    "dynamic/decor_phonograph_cawnival.dyn",
+    "dynamic/decor_phonograph_fantasy.dyn",
+    "dynamic/decor_phonograph_handmade.dyn",
+    "dynamic/decor_phonograph_rose.dyn"
   ],
-  "new": [],
+  "new": [
+    "databundles/anim_dynamic.zip/anim/dynamic/firepit_baker.zip",
+    "dynamic/firepit_baker.dyn"
+  ],
   "removed": []
 }
