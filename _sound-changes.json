@@ -1,10 +1,17 @@
 {
-  "_totalAll": 0,
-  "_totalChanged": 0,
-  "_totalNew": 0,
+  "_totalAll": 2,
+  "_totalChanged": 1,
+  "_totalNew": 1,
   "_totalRemoved": 0,
-  "all": {},
-  "changed": [],
-  "new": [],
+  "all": {
+    "dontstarve.fev": "Changed",
+    "gramaphone.fsb/DST_Advent_Gramaphone_i_136bpm_V1_VinylFX.ogg": "New"
+  },
+  "changed": [
+    "dontstarve.fev"
+  ],
+  "new": [
+    "gramaphone.fsb/DST_Advent_Gramaphone_i_136bpm_V1_VinylFX.ogg"
+  ],
   "removed": []
 }
