@@ -1,17 +1,25 @@
 {
-  "_totalAll": 2,
-  "_totalChanged": 1,
+  "_totalAll": 6,
+  "_totalChanged": 5,
   "_totalNew": 1,
   "_totalRemoved": 0,
   "all": {
     "dontstarve.fev": "Changed",
-    "gramaphone.fsb/DST_Advent_Gramaphone_i_136bpm_V1_VinylFX.ogg": "New"
+    "grotto.fev": "Changed",
+    "meta3.fev": "Changed",
+    "meta3.fsb/wind_ice_shimmer_LP_DST.ogg": "New",
+    "rifts4.fev": "Changed",
+    "terraria1.fev": "Changed"
   },
   "changed": [
-    "dontstarve.fev"
+    "dontstarve.fev",
+    "grotto.fev",
+    "meta3.fev",
+    "rifts4.fev",
+    "terraria1.fev"
   ],
   "new": [
-    "gramaphone.fsb/DST_Advent_Gramaphone_i_136bpm_V1_VinylFX.ogg"
+    "meta3.fsb/wind_ice_shimmer_LP_DST.ogg"
   ],
   "removed": []
 }
