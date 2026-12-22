@@ -1,32 +1,16 @@
 {
-  "_totalAll": 10,
-  "_totalChanged": 0,
-  "_totalNew": 10,
+  "_totalAll": 2,
+  "_totalChanged": 2,
+  "_totalNew": 0,
   "_totalRemoved": 0,
   "all": {
-    "databundles/bigportraits.zip/bigportraits/wathgrithr_dessert.xml": "New",
-    "databundles/bigportraits.zip/bigportraits/webber_dessert.xml": "New",
-    "databundles/bigportraits.zip/bigportraits/wendy_dessert.xml": "New",
-    "databundles/bigportraits.zip/bigportraits/wes_dessert.xml": "New",
-    "databundles/bigportraits.zip/bigportraits/wx78_dessert.xml": "New",
-    "wathgrithr_dessert.tex": "New",
-    "webber_dessert.tex": "New",
-    "wendy_dessert.tex": "New",
-    "wes_dessert.tex": "New",
-    "wx78_dessert.tex": "New"
+    "wes_dessert.tex": "Changed",
+    "wx78_dessert.tex": "Changed"
   },
-  "changed": [],
-  "new": [
-    "databundles/bigportraits.zip/bigportraits/wathgrithr_dessert.xml",
-    "databundles/bigportraits.zip/bigportraits/webber_dessert.xml",
-    "databundles/bigportraits.zip/bigportraits/wendy_dessert.xml",
-    "databundles/bigportraits.zip/bigportraits/wes_dessert.xml",
-    "databundles/bigportraits.zip/bigportraits/wx78_dessert.xml",
-    "wathgrithr_dessert.tex",
-    "webber_dessert.tex",
-    "wendy_dessert.tex",
+  "changed": [
     "wes_dessert.tex",
     "wx78_dessert.tex"
   ],
+  "new": [],
   "removed": []
 }
