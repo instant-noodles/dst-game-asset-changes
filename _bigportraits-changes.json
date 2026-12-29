@@ -1,16 +1,10 @@
 {
-  "_totalAll": 2,
-  "_totalChanged": 2,
+  "_totalAll": 0,
+  "_totalChanged": 0,
   "_totalNew": 0,
   "_totalRemoved": 0,
-  "all": {
-    "wes_dessert.tex": "Changed",
-    "wx78_dessert.tex": "Changed"
-  },
-  "changed": [
-    "wes_dessert.tex",
-    "wx78_dessert.tex"
-  ],
+  "all": {},
+  "changed": [],
   "new": [],
   "removed": []
 }
